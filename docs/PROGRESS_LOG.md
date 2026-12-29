@@ -286,3 +286,23 @@
 - **Blocker / Next Step for Public Push:**
   - `gh` CLI is not installed locally and the Antigravity **GitHub** plugin is not yet added/signed in.
   - Once the user installs/signs into the GitHub plugin (or provides an empty public GitHub repo URL), create/link the public repo and run `git push -u origin main`.
+
+---
+
+### Update #008 — `2026-12-29T13:03:13+05:30` | Public GitHub Repository Created & Pushed
+- **Type:** Repository Publish
+- **Author:** AI Assistant
+- **Status:** Completed & verified
+- **Repository Details:**
+  - **URL:** https://github.com/Adithya-Yadav18/AgriGuide
+  - **Visibility:** `PUBLIC`
+  - **Default Branch:** `main`
+  - **Initial Commit Pushed:** `d1672d2`
+  - **Direct ZIP Download:** https://github.com/Adithya-Yadav18/AgriGuide/archive/refs/heads/main.zip
+- **Verification:**
+  - `gh repo view Adithya-Yadav18/AgriGuide` confirmed `visibility: PUBLIC` and `defaultBranchRef: main`.
+  - `.env` and all secret files excluded via `.gitignore`.
+- **Notes for Collaborators:**
+  - Download the ZIP or clone `https://github.com/Adithya-Yadav18/AgriGuide.git`.
+  - Run `npm install`, create a local `.env` with your own credentials (`GEMINI_API_KEY`, `VACHANA_API_KEY_ID`, `SQL_*`, etc.), and run `npm run dev`.
+  - Even without PostgreSQL reachable, `/api/chat` falls back cleanly to the local verified corpus (`data/knowledge_base/`) and `INITIAL_VERIFIED_SCHEMES`.
